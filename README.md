@@ -37,8 +37,6 @@ Currently focused on building practical systems at the intersection of **data, A
 | [Machine_learning_lab](https://github.com/GeekyYanish/Machine_learning_lab) | Machine learning and data analysis notebooks for applied experimentation and analytics practice | Python, Jupyter Notebook |
 | [P2P_Library](https://github.com/GeekyYanish/P2P_Library) | Peer-to-peer networking and backend systems exploration | Go |
 | [peer_to_peer_lib](https://github.com/GeekyYanish/peer_to_peer_lib) | TypeScript-based peer-to-peer library experiments | TypeScript |
-| [Dog Breed Explorer](https://github.com/GeekyYanish/dog-breed-explorer) | Deployed JavaScript app for exploring dog breed information | JavaScript, Vercel |
-| [Full_stack_class](https://github.com/GeekyYanish/Full_stack_class) | Full-stack development coursework and lab practice | HTML, JavaScript |
 
 ---
 
