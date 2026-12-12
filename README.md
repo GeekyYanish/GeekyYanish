@@ -1,6 +1,6 @@
 # Hi, I'm Yanish Rai
 
-### Data Analytics | Full-Stack Development | AI Systems | Web3
+### Full-Stack Development | AI Systems | Web3 | Data Analytics
 
 I build data-rich applications, analytics workflows, and full-stack products that turn complex systems into measurable insights. My work spans evaluation dashboards, AI-powered platforms, blockchain applications, cybersecurity, and data engineering.
 
@@ -10,10 +10,10 @@ Currently focused on building practical systems at the intersection of **data, A
 
 ## What I Work On
 
-- **Data & Analytics:** data modeling, evaluation frameworks, dashboards, SQL, Python, Jupyter notebooks
 - **Full-Stack Engineering:** React, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, MongoDB
 - **AI Systems:** AI-assisted workflows, proctoring analytics, behavioral scoring, Ollama-based applications
 - **Web3 & Blockchain:** Ethers.js, Web3Modal, wallet integration, transparent transaction tracking
+- **Data & Analytics:** data modeling, evaluation frameworks, dashboards, SQL, Python, Jupyter notebooks
 - **Security & Cloud:** AWS fundamentals, vulnerability assessment, penetration testing basics
 
 ---
